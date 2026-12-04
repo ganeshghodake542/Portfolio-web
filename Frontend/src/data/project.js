@@ -1,0 +1,53 @@
+export const projects = [
+    {
+        slug: "careerconnect",
+        title: "CareerConnect",
+        category: "FULL-STACK · WEB",
+        text: "A MERN job portal for job seekers and recruiters.",
+        meta: "Personal project",
+        tags: ["React", "Node.js", "MongoDB"],
+        boxes: ["Web app", "API", "Database"],
+        source: "https://github.com/your-username/careerconnect",
+        flow: [
+            { name: "React", text: "Role-based pages for job seekers and recruiters." },
+            { name: "Express API", text: "Auth and role middleware protect the routes." },
+            { name: "MongoDB", text: "Stores the application data through Mongoose." },
+        ],
+        sections: [
+            { id: "problem", title: "Problem and context", body: ["Job seekers and recruiters need different tools on the same platform."] },
+            { id: "architecture", title: "System architecture", body: ["The React frontend is deployed on Render as a static site, and the backend as a web service."] },
+            { id: "decisions", title: "Key engineering decisions", body: ["Authentication uses JWT in cookies, with a custom AuthContext and role-based routing."] },
+            { id: "challenges", title: "Challenges and fixes", body: ["Cross-origin cookies needed Secure and SameSite=None, CORS settings and axios withCredentials.", "Page reloads returned 404 until I added a rewrite rule on Render."] },
+        ],
+    },
+    {
+        slug: "quicklogix",
+        title: "QuickLogix",
+        category: "FULL-STACK · LOGISTICS",
+        text: "A logistics and shipment tracking web app.",
+        meta: "Personal project · In progress",
+        tags: ["MongoDB", "Express", "React", "Node.js"],
+        boxes: ["Login", "Shipments", "Tracking"],
+        source: "https://github.com/your-username/quicklogix",
+        flow: [],
+        sections: [
+            { id: "progress", title: "Progress so far", body: ["Built the landing page, login and signup, JWT authentication, roles and protected routes."] },
+            { id: "next", title: "What is next", body: ["Moving to a multi-company model with owners, drivers, vehicles and customer bookings."] },
+        ],
+    },
+    {
+        slug: "rentease",
+        title: "RentEase",
+        category: "MERN · MACHINE LEARNING",
+        text: "A house rental app with a Python rent predictor.",
+        meta: "Personal project · In progress",
+        tags: ["React", "Express", "MongoDB", "Python"],
+        boxes: ["Listings", "Model", "Estimate"],
+        source: "https://github.com/your-username/rentease",
+        flow: [],
+        sections: [
+            { id: "overview", title: "Overview", body: ["A rental platform with two roles: tenant and owner."] },
+            { id: "ml", title: "Rent prediction", body: ["A separate Python service using scikit-learn is designed to estimate current, 5-year and 10-year rent."] },
+        ],
+    },
+];

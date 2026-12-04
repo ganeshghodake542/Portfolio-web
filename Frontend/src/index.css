@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+
+:root { --bg: #f7f6f4; --text: #14171c; --muted: #5f6672; }
+[data-theme="dark"] { --bg: #121212; --text: #eeeeee; --muted: #a0a6b0; }
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); }
